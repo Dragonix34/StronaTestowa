@@ -1,0 +1,69 @@
+body{
+    
+    background: #00bbff;
+    background: linear-gradient(90deg, rgba(0, 187, 255, 1) 0%, rgba(86, 219, 141, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    color: beige;
+}
+
+#Civilization{
+    color:aqua;
+    
+}
+
+#gra{
+    font-size:30px;
+    color:orange;
+}
+
+#gra:hover{
+    font-size:60px;
+    transition-duration:2s;
+    color:yellow;
+
+}
+
+.zdjecie{
+    width:200px;
+    height:200px;
+}
+
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.Widoczna th,
+.Widoczna td {
+    border: 1px solid black;
+    padding: 8px;
+    background-color: blue;
+}
+
+#pomoc td{
+    height: 100px;
+    width: 200px;
+}
+
+#kontener{
+    display:flex;
+    flex-direction: column;
+}
+
+#zdjeciazgry{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20;
+}
+
+#zdjeciazgry img{
+    border-radius: 25px;
+    box-shadow: 10px 10px 10px rgb(19, 0, 19);
+    transition-duration: 0,4s;
+}
+
+#zdjeciazgry img:hover{
+    border-radius: 25px;
+    box-shadow: 10px 10px 10px rgb(219, 171, 219);
+    transition-duration: 0,4s;
+}
